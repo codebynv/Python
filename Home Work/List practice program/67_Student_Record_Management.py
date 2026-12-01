@@ -21,7 +21,7 @@ def find_student(name):
 
 
 while True:
-    print("\\n1.Add  2.Display  3.Search  4.Update  5.Delete")
+    print("\n1.Add  2.Display  3.Search  4.Update  5.Delete")
     print("6.Sort by Name  7.Sort by Marks  8.Topper  9.Average  10.Exit")
     choice = input("Choice: ").strip()
 
