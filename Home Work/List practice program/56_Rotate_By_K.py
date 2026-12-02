@@ -1,7 +1,20 @@
-numbers = [10,20,30,40,50]
+# Rotate a list left and right by any integer offset.
 
-k = int(input("Enter Rotation: "))
+numbers = [10, 20, 30, 40, 50]
 
-print("Left :", numbers[k:] + numbers[:k])
+try:
+    rotation = int(input("Enter Rotation: "))
+except ValueError:
+    print("Rotation must be an integer.")
+    raise SystemExit(1)
 
-print("Right :", numbers[-k:] + numbers[:-k])
+if not numbers:
+    left = right = []
+else:
+    steps = rotation % len(numbers)
+    left = numbers[steps:] + numbers[:steps]
+    right = numbers[-steps:] + numbers[:-steps] if steps else numbers.copy()
+
+print("Original:", numbers)
+print("Left:", left)
+print("Right:", right)
