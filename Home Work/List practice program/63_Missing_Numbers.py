@@ -1,9 +1,14 @@
-numbers = [2,4,7,8,10]
+# Find missing integers between the smallest and largest input values.
 
-missing=[]
+numbers = [2, 4, 7, 8, 10]
 
-for i in range(min(numbers),max(numbers)+1):
-    if i not in numbers:
-        missing.append(i)
-
-print(missing)
+if not numbers:
+    print("No values supplied.")
+else:
+    present = set(numbers)
+    missing = [
+        value
+        for value in range(min(present), max(present) + 1)
+        if value not in present
+    ]
+    print("Missing Numbers:", missing)
