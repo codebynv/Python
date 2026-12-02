@@ -13,7 +13,8 @@ if not numbers:
 else:
     steps = rotation % len(numbers)
     left = numbers[steps:] + numbers[:steps]
-    right = numbers[-steps:] + numbers[:-steps] if steps else numbers.copy()
+    right_steps = (-rotation) % len(numbers)
+    right = numbers[right_steps:] + numbers[:right_steps]
 
 print("Original:", numbers)
 print("Left:", left)
