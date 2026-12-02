@@ -1,25 +1,15 @@
-# Word Frequency
+# Count words case-insensitively while ignoring surrounding punctuation.
 
-sentence = input("Enter Sentence : ")
+import re
 
-words = sentence.split()
+sentence = input("Enter Sentence: ")
+words = re.findall(r"[\w']+", sentence.casefold())
 
 frequency = {}
-
 for word in words:
+    frequency[word] = frequency.get(word, 0) + 1
 
-    if word in frequency:
-        frequency[word] += 1
-
-    else:
-        frequency[word] = 1
-
-print(frequency)
-
-unique = []
-
-for word in words:
-    if word not in unique:
-        unique.append(word)
-
-print("Unique Words :", unique)
+print("Word Frequency:", frequency)
+print("Unique Words:", list(frequency))
+if not words:
+    print("No words were found.")
