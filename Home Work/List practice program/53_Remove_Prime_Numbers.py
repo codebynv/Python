@@ -17,7 +17,8 @@ def is_prime(number):
     return True
 
 
-numbers = list(range(1, 21))
+# Include boundary values to demonstrate that 0 and 1 are not prime.
+numbers = [0, 1, 2, 3, 4, 9, 17, 25, 29, 49, 97]
 non_primes = [number for number in numbers if not is_prime(number)]
 
 print("Original List:", numbers)
