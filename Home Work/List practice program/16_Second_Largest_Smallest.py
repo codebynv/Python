@@ -6,6 +6,8 @@ unique_numbers = sorted(set(numbers))
 if len(unique_numbers) < 2:
     print("At least two distinct numbers are required.")
 else:
-    print("Sorted Distinct List =", unique_numbers)
-    print("Second Smallest =", unique_numbers[1])
-    print("Second Largest =", unique_numbers[-2])
+    second_smallest = unique_numbers[1]
+    second_largest = unique_numbers[-2]
+    print("Distinct Values:", unique_numbers)
+    print("Second Smallest:", second_smallest)
+    print("Second Largest:", second_largest)
