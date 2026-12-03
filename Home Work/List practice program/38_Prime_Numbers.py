@@ -2,23 +2,20 @@
 
 try:
     limit = int(input("Generate primes up to: "))
-    if limit < 2:
-        print("There are no prime numbers below 2.")
-    else:
-        primes = []
-        for number in range(2, limit + 1):
-            is_prime = True
-            divisor = 2
-
-            while divisor * divisor <= number:
-                if number % divisor == 0:
-                    is_prime = False
-                    break
-                divisor += 1
-
-            if is_prime:
-                primes.append(number)
-
-        print("Prime Numbers:", primes)
 except ValueError:
     print("Please enter a valid integer.")
+    raise SystemExit(1)
+
+if limit < 2:
+    print("There are no prime numbers below 2.")
+else:
+    is_prime = [True] * (limit + 1)
+    is_prime[0] = is_prime[1] = False
+
+    for candidate in range(2, int(limit ** 0.5) + 1):
+        if is_prime[candidate]:
+            for multiple in range(candidate * candidate, limit + 1, candidate):
+                is_prime[multiple] = False
+
+    primes = [number for number, prime in enumerate(is_prime) if prime]
+    print("Prime Numbers:", primes)
