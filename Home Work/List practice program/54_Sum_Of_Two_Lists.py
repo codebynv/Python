@@ -1,9 +1,13 @@
-list1 = [10,20,30,40]
-list2 = [1,2,3,4]
+# Add corresponding values from two lists of equal length.
 
-result = []
+list1 = [10, 20, 30, 40]
+list2 = [1, 2, 3, 4]
 
-for i in range(len(list1)):
-    result.append(list1[i] + list2[i])
+if len(list1) != len(list2):
+    raise ValueError("Both lists must have the same number of elements.")
 
-print(result)
+result = [left + right for left, right in zip(list1, list2)]
+
+print("First List:", list1)
+print("Second List:", list2)
+print("Element-wise Sum:", result)
