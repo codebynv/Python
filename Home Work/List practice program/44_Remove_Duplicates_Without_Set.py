@@ -1,11 +1,21 @@
-# Remove Duplicate Elements without using set()
+# Remove duplicate integer values without using set().
 
-numbers = list(map(int, input("Enter Numbers : ").split()))
+raw_values = input("Enter Numbers (space-separated): ").strip()
+
+if not raw_values:
+    print("No numbers entered.")
+    raise SystemExit(0)
+
+try:
+    numbers = list(map(int, raw_values.split()))
+except ValueError:
+    print("Please enter integers separated by spaces.")
+    raise SystemExit(1)
 
 unique = []
+for number in numbers:
+    if number not in unique:
+        unique.append(number)
 
-for num in numbers:
-    if num not in unique:
-        unique.append(num)
-
-print("Unique List :", unique)
+print("Original List:", numbers)
+print("Unique List:", unique)
