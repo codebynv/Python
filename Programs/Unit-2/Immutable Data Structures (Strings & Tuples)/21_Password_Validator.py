@@ -3,18 +3,19 @@
 
 password = input("Enter Password: ")
 
-has_digit = False
-has_special = False
+requirements = {
+    "at least 8 characters": len(password) >= 8,
+    "at least one digit": any(ch.isdigit() for ch in password),
+    "at least one special character (@#$%^&*!)": any(
+        ch in "@#$%^&*!" for ch in password
+    ),
+}
 
-special = "@#$%^&*!"
+failed = [rule for rule, passed in requirements.items() if not passed]
 
-for ch in password:
-    if ch.isdigit():
-        has_digit = True
-    if ch in special:
-        has_special = True
-
-if len(password) >= 8 and has_digit and has_special:
-    print("Valid Password")
+if failed:
+    print("Invalid Password. Missing:")
+    for rule in failed:
+        print("-", rule)
 else:
-    print("Invalid Password")
+    print("Valid Password")
