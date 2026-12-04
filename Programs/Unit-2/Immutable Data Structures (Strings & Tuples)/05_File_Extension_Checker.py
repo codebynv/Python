@@ -1,17 +1,19 @@
 # Program 05
 # Check File Type
-#trying new things gpt
 
-filename = input("Enter File Name: ")
+from pathlib import Path
 
-if filename.endswith(".txt"):
-    print("Text File")
+filename = input("Enter File Name: ").strip()
+extension = Path(filename).suffix.lower()
 
-elif filename.endswith(".py"):
-    print("Python File")
+file_types = {
+    ".txt": "Text File",
+    ".py": "Python File",
+    ".doc": "Document File",
+    ".docx": "Document File",
+}
 
-elif filename.endswith(".doc") or filename.endswith(".docx"):
-    print("Document File")
-
+if not filename or extension == "":
+    print("Please enter a filename with an extension.")
 else:
-    print("Unknown File Type")
+    print(file_types.get(extension, "Unknown File Type"))
