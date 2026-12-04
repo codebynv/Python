@@ -1,11 +1,13 @@
 # Program 18
 # Extract Data from API Response
-#gpt
 
 api_response = "name:John Doe|age:30|city:New York"
 
-parts = api_response.split("|")
+for item in api_response.split("|"):
+    key, separator, value = item.partition(":")
 
-for item in parts:
-    key, value = item.split(":")
-    print(key, "=", value)
+    if not separator or not key.strip():
+        print("Skipping malformed item:", item)
+        continue
+
+    print(key.strip(), "=", value.strip())
