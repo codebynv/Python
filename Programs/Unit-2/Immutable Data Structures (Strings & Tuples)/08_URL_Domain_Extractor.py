@@ -1,12 +1,18 @@
 # Program 08
 # Extract Domain from URL
-#gpt need to understand
 
-url = "https://www.example.com/page"
+from urllib.parse import urlsplit
 
-start = url.find("//") + 2
-end = url.find("/", start)
+url = input("Enter URL: ").strip()
 
-domain = url[start:end]
+# urlsplit needs a scheme to recognize a hostname reliably.
+if url and "://" not in url:
+    url = "https://" + url
 
-print("Domain :", domain)
+parsed_url = urlsplit(url)
+domain = parsed_url.hostname
+
+if domain:
+    print("Domain:", domain.lower())
+else:
+    print("Invalid URL or missing domain.")
