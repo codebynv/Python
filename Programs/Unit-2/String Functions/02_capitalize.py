@@ -1,5 +1,7 @@
-# Capitalize First Character
+# Capitalize First Character vs Every Word
 
 text = input("Enter String: ")
 
-print("Result =", text.capitalize())
+print("Original  =", repr(text))
+print("Capitalize =", text.capitalize())
+print("Title      =", text.title())
