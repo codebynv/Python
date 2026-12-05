@@ -2,7 +2,6 @@
 # Remove All White Spaces
 
 text = input("Enter String: ")
+result = "".join(text.split())
 
-result = text.replace(" ", "")
-
-print("Result :", result)
+print("Result:", result)
