@@ -1,9 +1,11 @@
 # Remove Item
 
-numbers = [10, 20, 30, 20, 40]
+fruits = ["Apple", "Banana", "Mango", "Orange"]
+print("Original List:", fruits)
 
-print("Before Remove :", numbers)
-
-numbers.remove(20)
-
-print("After Remove :", numbers)
+item = input("Enter fruit to remove: ").strip()
+try:
+    fruits.remove(item)
+    print("Updated List:", fruits)
+except ValueError:
+    print(f"{item!r} is not present; the list remains unchanged.")
