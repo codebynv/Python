@@ -1,9 +1,12 @@
 # Find Index
 
 fruits = ["Apple", "Banana", "Mango", "Orange"]
+print("List:", fruits)
 
-print("List :", fruits)
+search_item = input("Enter fruit to find: ").strip()
 
-position = fruits.index("Mango")
-
-print("Index of Mango :", position)
+try:
+    position = fruits.index(search_item)
+    print(f"{search_item} found at index {position}.")
+except ValueError:
+    print(f"{search_item!r} is not present in the list.")
