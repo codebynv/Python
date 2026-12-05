@@ -2,4 +2,7 @@
 
 text = input("Enter String: ")
 
-print(text.isalnum())
+if text == "":
+    print("Input is empty; isalnum() returns False.")
+else:
+    print("Contains only letters and numbers =", text.isalnum())
