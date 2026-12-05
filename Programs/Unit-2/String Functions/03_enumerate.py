@@ -2,5 +2,8 @@
 
 text = input("Enter String: ")
 
-for index, value in enumerate(text):
-    print(index, value)
+if not text:
+    print("The string is empty.")
+else:
+    for index, value in enumerate(text, start=1):
+        print(f"Position {index}: {value}")
