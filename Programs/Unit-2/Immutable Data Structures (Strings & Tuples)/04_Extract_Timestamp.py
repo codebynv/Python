@@ -1,9 +1,14 @@
 # Program 04
 # Extract Timestamp from Log
-#gpt
 
-log = "2025-01-03 14:35:29 - Error: Database connection failed"
+from datetime import datetime
 
-timestamp = log[:19]
+log = input("Enter log line: ").strip()
+timestamp_text = log[:19]
 
-print("Timestamp :", timestamp)
+try:
+    datetime.strptime(timestamp_text, "%Y-%m-%d %H:%M:%S")
+except ValueError:
+    print("Invalid log timestamp. Expected YYYY-MM-DD HH:MM:SS.")
+else:
+    print("Timestamp:", timestamp_text)
