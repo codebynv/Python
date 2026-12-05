@@ -1,11 +1,15 @@
 # Pop Item
 
 numbers = [10, 20, 30, 40]
+print("Original List:", numbers)
 
-print("Original List :", numbers)
-
-removed = numbers.pop()
-
-print("Removed Item :", removed)
-
-print("Updated List :", numbers)
+if not numbers:
+    print("Cannot remove an item from an empty list.")
+else:
+    raw_index = input("Enter index to remove (press Enter for last item): ").strip()
+    try:
+        removed = numbers.pop() if raw_index == "" else numbers.pop(int(raw_index))
+        print("Removed Item:", removed)
+        print("Updated List:", numbers)
+    except (ValueError, IndexError):
+        print("Enter a valid integer index within the list range.")
