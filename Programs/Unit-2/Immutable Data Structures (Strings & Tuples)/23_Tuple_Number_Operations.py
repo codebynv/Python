@@ -3,14 +3,12 @@
 
 numbers = (5, 10, 15, 20, 25, 30)
 
-print("Maximum :", max(numbers))
-print("Minimum :", min(numbers))
-print("Sum :", sum(numbers))
+if numbers:
+    print("Maximum:", max(numbers))
+    print("Minimum:", min(numbers))
+    print("Sum:", sum(numbers))
+else:
+    print("The tuple is empty.")
 
-even = ()
-
-for num in numbers:
-    if num % 2 == 0:
-        even += (num,)
-
-print("Even Numbers :", even)
+even = tuple(num for num in numbers if num % 2 == 0)
+print("Even Numbers:", even)
