@@ -2,8 +2,9 @@
 # Student Tuple
 
 student = ("Alice", 20, "A")
+name, age, grade = student
 
-print("Name :", student[0])
-print("Grade :", student[2])
-
+print("Name:", name)
+print("Age:", age)
+print("Grade:", grade)
 print("Grade A appears", student.count("A"), "time(s)")
