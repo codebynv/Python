@@ -1,13 +1,11 @@
 # Program 09
 # Extract Key and Value
 
+text = input("Enter key=value pair: ")
+key, separator, value = text.partition("=")
 
-text = "server=192.168.1.1"
-
-position = text.find("=")
-
-key = text[:position]
-value = text[position + 1:]
-
-print("Key :", key)
-print("Value :", value)
+if not separator or not key.strip():
+    print("Invalid input. Expected a non-empty key=value pair.")
+else:
+    print("Key:", key.strip())
+    print("Value:", value.strip())
