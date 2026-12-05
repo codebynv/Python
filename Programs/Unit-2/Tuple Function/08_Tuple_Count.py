@@ -2,8 +2,11 @@
 
 numbers = (10, 20, 30, 20, 40, 20, 50)
 
-print("Tuple :", numbers)
+print("Tuple:", numbers)
 
-print("20 appears", numbers.count(20), "times")
-
-print("10 appears", numbers.count(10), "times")
+try:
+    value = int(input("Enter a number to count: "))
+except ValueError:
+    print("Please enter a valid integer.")
+else:
+    print(f"{value} appears {numbers.count(value)} time(s)")
