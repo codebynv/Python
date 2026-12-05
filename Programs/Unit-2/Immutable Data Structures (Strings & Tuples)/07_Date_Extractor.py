@@ -1,12 +1,15 @@
 # Program 07
 # Extract Year, Month and Day
 
-date = input("Enter Date (YYYY-MM-DD): ")
+from datetime import datetime
 
-year = date[:4]
-month = date[5:7]
-day = date[8:10]
+date_text = input("Enter Date (YYYY-MM-DD): ").strip()
 
-print("Year :", year)
-print("Month :", month)
-print("Day :", day)
+try:
+    parsed_date = datetime.strptime(date_text, "%Y-%m-%d")
+except ValueError:
+    print("Invalid date. Use a real date in YYYY-MM-DD format.")
+else:
+    print("Year:", parsed_date.strftime("%Y"))
+    print("Month:", parsed_date.strftime("%m"))
+    print("Day:", parsed_date.strftime("%d"))
