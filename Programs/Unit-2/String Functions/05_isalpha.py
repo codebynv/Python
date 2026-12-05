@@ -2,4 +2,5 @@
 
 text = input("Enter String: ")
 
-print(text.isalpha())
+print("Contains only letters =", text.isalpha())
+print("Note: spaces, digits and punctuation make isalpha() return False.")
