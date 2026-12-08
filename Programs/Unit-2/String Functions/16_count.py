@@ -3,4 +3,10 @@
 text = input("Enter String: ")
 word = input("Enter Substring: ")
 
-print("Count =", text.count(word))
+if word == "":
+    print("Enter a non-empty substring to search.")
+else:
+    print("Count =", text.count(word))
+    print("Overlapping matches are not counted separately.")
+
+# count() returns the number of non-overlapping occurrences.
