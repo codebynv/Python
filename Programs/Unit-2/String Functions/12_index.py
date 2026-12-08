@@ -5,6 +5,8 @@ word = input("Enter Substring: ")
 
 try:
     position = text.index(word)
-    print("Position =", position)
+    print("First Position =", position)
 except ValueError:
     print("Substring Not Found")
+
+# Unlike find(), index() raises ValueError when the substring is absent.
