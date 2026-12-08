@@ -11,5 +11,8 @@ else:
         removed = numbers.pop() if raw_index == "" else numbers.pop(int(raw_index))
         print("Removed Item:", removed)
         print("Updated List:", numbers)
+        print("Remaining Items:", len(numbers))
     except (ValueError, IndexError):
         print("Enter a valid integer index within the list range.")
+
+# pop() returns the removed item; pop() without an index removes the last item.
