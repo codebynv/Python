@@ -1,7 +1,9 @@
 # Split String
 
-text = input("Enter String: ")
+text = input("Enter a sentence: ")
 
-result = text.split()
+words = text.split()
+print("Words:", words)
+print("Word Count:", len(words))
 
-print(result)
+# split() without an argument handles repeated spaces and tabs.
