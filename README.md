@@ -53,3 +53,9 @@ python -m ruff check .
 
 - No secrets or credentials should be committed.
 - OS/editor junk and dependency folders are ignored via `.gitignore`.
+
+## Daily maintenance
+
+- Keep interactive coursework scripts separate from reusable modules.
+- Add or update smoke tests when a reusable script gains a new behavior.
+- Run `python -m pytest -q` and `python -m ruff check .` before treating a change as verified.
