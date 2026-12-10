@@ -1,0 +1,55 @@
+﻿# Python Practice & Coursework
+
+A structured collection of Python exercises, coursework, and practice programs maintained by **Nirav Vala** (`codebynv`).
+
+This repository documents hands-on learning across core Python fundamentals, data structures, object-oriented programming, file handling, exception handling, and small practice projects.
+
+## Repository Structure
+
+- `Programs/Unit-1/` - Python basics, operators, control flow, and introductory scripts
+- `Programs/Unit-2/` - Data structures and functions (lists, tuples, sets, dictionaries, strings)
+- `Programs/Unit-3/` - OOP, modules, file handling, and exception handling
+- `Programs/Unit-4/` - Advanced Python topics and notebooks
+- `Programs/Unit-5/` - Additional advanced exercises/notebooks
+- `Home Work/` - Practice programs and list exercises
+- `Assignment/` - Course assignment/reference documents
+- `docs/` - Supporting notes and guides
+- `tests/` - Automated smoke/unit tests for selected reusable scripts
+
+## Requirements
+
+- Python 3.10+ (tested with Python 3.13)
+- `pip` for installing development tools
+
+## Setup
+
+```bash
+python -m venv .venv
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements-dev.txt
+```
+
+## Run Tests
+
+```bash
+python -m pytest -q
+```
+
+## Lint
+
+```bash
+python -m ruff check .
+```
+
+## Notes
+
+- Many files in `Programs/` and `Home Work/` are learning exercises and may be interactive (they prompt for input).
+- Scripts that are intended to be reusable expose functions and use a `if __name__ == "__main__":` guard.
+- Course documents (`.pdf`, `.docx`, `.pptx`, `.xlsx`, `.ipynb`) are kept as learning artifacts.
+
+## Maintenance
+
+- No secrets or credentials should be committed.
+- OS/editor junk and dependency folders are ignored via `.gitignore`.

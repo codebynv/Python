@@ -1,4 +1,4 @@
-# Python cache
+﻿# Python cache
 __pycache__/
 *.py[cod]
 
@@ -21,3 +21,12 @@ htmlcov/
 # Local tooling
 .vscode/
 .idea/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Node / JS dependencies (not part of Python exercises)
+node_modules/
