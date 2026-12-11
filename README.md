@@ -59,3 +59,14 @@ python -m ruff check .
 - Keep interactive coursework scripts separate from reusable modules.
 - Add or update smoke tests when a reusable script gains a new behavior.
 - Run `python -m pytest -q` and `python -m ruff check .` before treating a change as verified.
+
+## Daily practice workflow
+
+Use this repository as a progression log rather than running every script as one program:
+
+1. Pick one unit or topic folder and run a small group of related exercises.
+2. Check input handling and boundary cases, not only the sample input.
+3. For reusable logic, move it into a function and keep interactive execution behind `if __name__ == "__main__":`.
+4. Run `python -m pytest -q` after changing reusable scripts, then run `python -m ruff check .` to catch style and basic correctness issues.
+5. Update the relevant notes when a solution or folder structure changes.
+
