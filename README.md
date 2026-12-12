@@ -70,3 +70,6 @@ Use this repository as a progression log rather than running every script as one
 4. Run `python -m pytest -q` after changing reusable scripts, then run `python -m ruff check .` to catch style and basic correctness issues.
 5. Update the relevant notes when a solution or folder structure changes.
 
+## Exercise review checklist
+
+For each new exercise, include a clear problem statement, representative input, expected output, and at least one boundary case. Prefer small functions for reusable logic, validate user input before conversion, and keep interactive prompts inside the executable entry point. Run the test suite and linter after changing shared code.
