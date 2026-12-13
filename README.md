@@ -73,3 +73,13 @@ Use this repository as a progression log rather than running every script as one
 ## Exercise review checklist
 
 For each new exercise, include a clear problem statement, representative input, expected output, and at least one boundary case. Prefer small functions for reusable logic, validate user input before conversion, and keep interactive prompts inside the executable entry point. Run the test suite and linter after changing shared code.
+
+## Reliable command-line exercise design
+
+When turning a learning exercise into a reusable command-line script:
+
+- Keep calculation or transformation logic in functions that can be imported without prompting for input.
+- Parse and validate user input at the command-line boundary, then pass typed values into the reusable logic.
+- Handle empty input, malformed values, and boundary values explicitly.
+- Keep file paths configurable instead of depending on the current working directory.
+- Add focused tests for the reusable function and keep interactive examples runnable as standalone scripts.
