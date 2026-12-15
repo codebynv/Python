@@ -83,3 +83,13 @@ When turning a learning exercise into a reusable command-line script:
 - Handle empty input, malformed values, and boundary values explicitly.
 - Keep file paths configurable instead of depending on the current working directory.
 - Add focused tests for the reusable function and keep interactive examples runnable as standalone scripts.
+
+## Python learning progression review
+
+When adding a new practice topic, keep the learning sequence visible:
+
+- Start with a small example that demonstrates the core syntax or data structure.
+- Add one variation that changes an input or boundary condition.
+- Explain the expected output and the reason behind it.
+- Convert reusable logic into a function before expanding the exercise.
+- Add a test for the important behavior so later refactoring does not silently change the result.
