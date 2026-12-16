@@ -93,3 +93,7 @@ When adding a new practice topic, keep the learning sequence visible:
 - Explain the expected output and the reason behind it.
 - Convert reusable logic into a function before expanding the exercise.
 - Add a test for the important behavior so later refactoring does not silently change the result.
+
+## Python debugging routine
+
+When a script behaves unexpectedly, reduce the issue to the smallest reproducible input. Inspect types and intermediate values, check boundary cases, and only then change the implementation; keep the failing example as a regression check.
