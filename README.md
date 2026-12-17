@@ -97,3 +97,7 @@ When adding a new practice topic, keep the learning sequence visible:
 ## Python debugging routine
 
 When a script behaves unexpectedly, reduce the issue to the smallest reproducible input. Inspect types and intermediate values, check boundary cases, and only then change the implementation; keep the failing example as a regression check.
+
+## Unit test design notes
+
+Write tests around observable behavior rather than implementation details. Cover a normal input, an empty or invalid input, and an important boundary value; keep each test independent so one failure does not affect later cases.
