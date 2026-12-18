@@ -101,3 +101,7 @@ When a script behaves unexpectedly, reduce the issue to the smallest reproducibl
 ## Unit test design notes
 
 Write tests around observable behavior rather than implementation details. Cover a normal input, an empty or invalid input, and an important boundary value; keep each test independent so one failure does not affect later cases.
+
+## Dependency and environment notes
+
+Document the Python version and required packages for each runnable exercise. Prefer a reproducible dependency file, avoid machine-specific absolute paths, and verify setup instructions in a clean virtual environment.
