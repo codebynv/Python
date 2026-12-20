@@ -105,3 +105,14 @@ Write tests around observable behavior rather than implementation details. Cover
 ## Dependency and environment notes
 
 Document the Python version and required packages for each runnable exercise. Prefer a reproducible dependency file, avoid machine-specific absolute paths, and verify setup instructions in a clean virtual environment.
+
+## Function design and reuse checklist
+
+When turning repeated code into a function:
+
+- Give the function one clearly stated responsibility.
+- Pass changing values as parameters instead of relying on hidden global state.
+- Return computed results when callers need to use them; reserve printing for presentation.
+- Choose names that describe the action or returned value.
+- Document assumptions for optional arguments and mutable inputs.
+- Test normal, boundary, and invalid inputs independently.
