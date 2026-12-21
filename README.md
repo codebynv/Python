@@ -116,3 +116,14 @@ When turning repeated code into a function:
 - Choose names that describe the action or returned value.
 - Document assumptions for optional arguments and mutable inputs.
 - Test normal, boundary, and invalid inputs independently.
+
+## Debugging with minimal reproducible examples
+
+When a Python exercise behaves unexpectedly:
+
+- Reduce the input to the smallest case that still reproduces the issue.
+- Identify the expected output before changing the implementation.
+- Inspect intermediate values at the point where behavior diverges.
+- Check types and boundary conditions before rewriting the algorithm.
+- Change one cause at a time and rerun the same example.
+- Keep the reproducing input with the exercise so the fix can be checked later.
