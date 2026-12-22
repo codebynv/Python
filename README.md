@@ -127,3 +127,8 @@ When a Python exercise behaves unexpectedly:
 - Check types and boundary conditions before rewriting the algorithm.
 - Change one cause at a time and rerun the same example.
 - Keep the reproducing input with the exercise so the fix can be checked later.
+
+
+## Pytest Fixture Design
+
+Use fixtures to provide repeatable setup for tests that share input data or resources. Keep fixtures small and focused, choose an appropriate scope, and isolate tests from external state. Prefer testing observable behavior and edge cases over duplicating implementation details in assertions.
