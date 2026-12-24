@@ -132,3 +132,8 @@ When a Python exercise behaves unexpectedly:
 ## Pytest Fixture Design
 
 Use fixtures to provide repeatable setup for tests that share input data or resources. Keep fixtures small and focused, choose an appropriate scope, and isolate tests from external state. Prefer testing observable behavior and edge cases over duplicating implementation details in assertions.
+
+
+## Structured Logging Guidelines
+
+Use the standard logging module instead of scattered diagnostic prints in reusable scripts. Include useful context such as operation, record identifier, and exception details, while avoiding secrets or unnecessary personal data. Choose log levels consistently and keep messages actionable for debugging.
