@@ -137,3 +137,8 @@ Use fixtures to provide repeatable setup for tests that share input data or reso
 ## Structured Logging Guidelines
 
 Use the standard logging module instead of scattered diagnostic prints in reusable scripts. Include useful context such as operation, record identifier, and exception details, while avoiding secrets or unnecessary personal data. Choose log levels consistently and keep messages actionable for debugging.
+
+
+## Environment Configuration
+
+Keep environment-specific settings outside reusable source code and load them through a clearly defined configuration layer. Provide safe defaults for local development, validate required values at startup, and never commit credentials or tokens. Document the expected variable names and provide an example file containing placeholders only.
